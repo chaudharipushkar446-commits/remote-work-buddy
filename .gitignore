@@ -1,0 +1,5 @@
+.env
+.env.txt
+buddy.db
+__pycache__/
+*.pyc
